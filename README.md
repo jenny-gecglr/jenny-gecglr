@@ -1,17 +1,27 @@
-<img src="jenny-welcome-cover.jpg" alt="Hello, I'm Jenny. Welcome." width="770">
+<img src="jenny-welcome-cover-2.jpg" alt="Hello, I'm Jenny. Welcome." width="770">
 
 I build and test AI workflows for YouTube production and knowledge management. Here you'll find the Python tools and Claude skills I use to check scripts, render scenes and manage notes. E-commerce and digital marketing projects are in development.
+
+I build AI tools for things I actually do.
 
 ## Start here
 
 | Repository | What you'll see |
 |---|---|
-| [word-by-word-captions](https://github.com/jenny-gecglr/word-by-word-captions) | A caption demo you can look at right away, with words appearing one by one in a line that never moves. |
-| [scene-list-to-video](https://github.com/jenny-gecglr/scene-list-to-video) | Scene by scene rendering with a cache, so an edit renders only the scenes you changed, plus a self test you can run. |
-| [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis) | The project where channel strategy meets code, from a competitor's link to a first script. |
-| [safe-ai-punctuation](https://github.com/jenny-gecglr/safe-ai-punctuation) | A standalone tool that checks a model's output and proves it changed no word of your transcript. |
+| [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis) | The project where channel strategy meets code, from a competitor's link to a first script, with a full demo you can run. |
+| [video-production-kit](https://github.com/jenny-gecglr/video-production-kit) | Six tools in one place, from captions and scene rendering to voiceover and quote cards, with my yes at the costly steps. |
 | [second-brain-from-scratch](https://github.com/jenny-gecglr/second-brain-from-scratch) | A second brain guide that covers setup, daily use and restoring from a backup. |
+| [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator) | Hand Claude a prompt file and get numbered images and video from Google Flow, with credit approval, a storyboard and a rough cut. |
 | [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
+| [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit) | Checks that catch wrong or broken generated images and clips before the edit. |
+
+### More collections
+
+| Collection | What it holds |
+|---|---|
+| [check-ai-writing-kit](https://github.com/jenny-gecglr/check-ai-writing-kit) | Code checks for what a language model wrote: punctuation that changes no word, script rhythm and repeats, prompt rules. |
+| [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit) | Skills that keep an Obsidian vault honest when an agent works in it, plus a watch history journal. |
+| [ai-orchestration-kit-build-your-own-ai-tools](https://github.com/jenny-gecglr/ai-orchestration-kit-build-your-own-ai-tools) | A guide with starter templates for running AI tools as a team: one manager, cheap agents for reading, Python for measuring. |
 
 ## How I work
 
