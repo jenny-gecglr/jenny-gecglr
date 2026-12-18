@@ -23,7 +23,7 @@ I build AI tools for things I actually do.
 | [imdb-netflix-watch-journal-to-second-brain](https://github.com/jenny-gecglr/imdb-netflix-watch-journal-to-second-brain) | A private journal of what I watched, from my Netflix and IMDb history. |
 | [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator) | Hand Claude a prompt file and get numbered images and video from Google Flow, with credit approval, a storyboard and a rough cut. |
 | [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
-| [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool) | A decision guide: the simplest code tool for each animated scene. |
+| [batch-upscale-to-4k-use-google-colab-gpu](https://github.com/jenny-gecglr/batch-upscale-to-4k-use-google-colab-gpu) | Colab Batch Upscaler: drop a zip of images into Drive and get every one back 4x larger on a Colab GPU. |
 
 ## How I work
 
