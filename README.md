@@ -1,4 +1,4 @@
-<img src="jenny-welcome-cover-2.jpg" alt="Hello, I'm Jenny. Welcome." width="770">
+<img src="jenny-welcome-cover-3.jpg" alt="Hello, I'm Jenny. Welcome." width="770">
 
 I build and test AI workflows for YouTube production and knowledge management. Here you'll find the Python tools and Claude skills I use to check scripts, render scenes and manage notes. E-commerce and digital marketing projects are in development.
 
