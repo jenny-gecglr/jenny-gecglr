@@ -2,8 +2,6 @@
 
 I build and test AI workflows for YouTube production and knowledge management. Here you'll find the Python tools and Claude skills I use to check scripts, render scenes and manage notes. E-commerce and digital marketing projects are in development.
 
-I build AI tools for things I actually do.
-
 ## Start here
 
 | Repository | What you'll see |
@@ -35,17 +33,10 @@ I build AI tools for things I actually do.
 - Never sign off on anything without human approval.
 - Small test first, then scale.
 
-## What you'll find here
-
-| Topic | Contents |
-|---|---|
-| AI and Claude skills | Kits of Claude Code skills, an orchestration kit for running AI tools as a team, and small Claude Code helpers |
-| YouTube production | Captions, voiceover with word timing, scene rendering, Google Flow generation and competitor analysis |
-| Obsidian second brain | A setup guide, a vault checker, session handoffs and imports from YouTube and viewing history |
-| Checks | Python checks for scripts, punctuation, generated images and clips |
-| E-commerce and digital marketing | In development |
-
 ## All projects
+
+<details>
+<summary>Show all 23 projects by topic</summary>
 
 **Video production**
 - [video-production-kit](https://github.com/jenny-gecglr/video-production-kit): from script to finished video, with my yes at the costly steps
@@ -79,6 +70,8 @@ I build AI tools for things I actually do.
 - [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit): run AI tools as a team, with starter templates
 - [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band): context and usage limits in one band in Claude Code
 - [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing): find private things in a skill before publishing it
+
+</details>
 
 ## Tools
 
