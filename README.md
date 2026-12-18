@@ -8,20 +8,22 @@ I build AI tools for things I actually do.
 
 | Repository | What you'll see |
 |---|---|
-| [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis) | The project where channel strategy meets code, from a competitor's link to a first script, with a full demo you can run. |
+| [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit) | Build a second brain from zero, then keep it honest: a setup guide, a YouTube-to-notes skill, a vault checker, handoff notes and a viewing journal. |
 | [video-production-kit](https://github.com/jenny-gecglr/video-production-kit) | Six tools in one place, from captions and scene rendering to voiceover and quote cards, with my yes at the costly steps. |
-| [second-brain-from-scratch](https://github.com/jenny-gecglr/second-brain-from-scratch) | A second brain guide that covers setup, daily use and restoring from a backup. |
+| [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis) | YouTube Research Kit: the project where channel strategy meets code, from a competitor's link to a first script, plus a one-command channel report and decision forms, with a full demo you can run. |
+| [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit) | A guide with starter templates for running AI tools as a team: one manager, cheap agents for reading, Python for measuring. |
+| [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit) | Checks that catch wrong or broken generated images and clips before the edit. |
+| [check-ai-writing-kit](https://github.com/jenny-gecglr/check-ai-writing-kit) | Code checks for what a language model wrote: punctuation that changes no word, script rhythm and repeats, prompt rules. |
+
+### Also on their own
+
+| Repository | What it does |
+|---|---|
+| [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing) | Finds private things in a skill before you publish it. |
+| [imdb-netflix-watch-journal-to-second-brain](https://github.com/jenny-gecglr/imdb-netflix-watch-journal-to-second-brain) | A private journal of what I watched, from my Netflix and IMDb history. |
 | [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator) | Hand Claude a prompt file and get numbered images and video from Google Flow, with credit approval, a storyboard and a rough cut. |
 | [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
-| [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit) | Checks that catch wrong or broken generated images and clips before the edit. |
-
-### More collections
-
-| Collection | What it holds |
-|---|---|
-| [check-ai-writing-kit](https://github.com/jenny-gecglr/check-ai-writing-kit) | Code checks for what a language model wrote: punctuation that changes no word, script rhythm and repeats, prompt rules. |
-| [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit) | Skills that keep an Obsidian vault honest when an agent works in it, plus a watch history journal. |
-| [ai-orchestration-kit-build-your-own-ai-tools](https://github.com/jenny-gecglr/ai-orchestration-kit-build-your-own-ai-tools) | A guide with starter templates for running AI tools as a team: one manager, cheap agents for reading, Python for measuring. |
+| [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool) | A decision guide: the simplest code tool for each animated scene. |
 
 ## How I work
 
@@ -53,7 +55,7 @@ I build AI tools for things I actually do.
 - [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator): images and video from Google Flow with credit approval
 - [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool): the simplest code tool for each animated scene
 - [quote-cards-and-shorts](https://github.com/jenny-gecglr/quote-cards-and-shorts): quote cards and short vertical videos from my own pictures
-- [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis): a new channel built from a competitor study
+- [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis): YouTube Research Kit, a new channel built from a competitor study
 
 **Image and video tools**
 - [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit): catch wrong or broken generated images and clips before the edit
@@ -67,14 +69,14 @@ I build AI tools for things I actually do.
 
 **Second brain**
 - [second-brain-from-scratch](https://github.com/jenny-gecglr/second-brain-from-scratch): build an Obsidian vault kept by AI, from zero
-- [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit): skills that keep a vault honest when an agent works in it
+- [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit): build a second brain from zero, then keep it honest
 - [obsidian-second-brain-vault-checker](https://github.com/jenny-gecglr/obsidian-second-brain-vault-checker): find what an agent broke in a vault
 - [session-handoff-notes](https://github.com/jenny-gecglr/session-handoff-notes): end a session with a checked handoff note
 - [youtube-to-second-brain](https://github.com/jenny-gecglr/youtube-to-second-brain): learn from YouTube channels into your own notes
 - [imdb-netflix-watch-journal-to-second-brain](https://github.com/jenny-gecglr/imdb-netflix-watch-journal-to-second-brain): a private journal of what I watched
 
 **Other**
-- [ai-orchestration-kit-build-your-own-ai-tools](https://github.com/jenny-gecglr/ai-orchestration-kit-build-your-own-ai-tools): run AI tools as a team that spends fewer tokens
+- [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit): run AI tools as a team, with starter templates
 - [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band): context and usage limits in one band in Claude Code
 - [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing): find private things in a skill before publishing it
 
