@@ -18,7 +18,7 @@ I build and test AI workflows for YouTube production and knowledge management. H
 | Repository | What it does |
 |---|---|
 | [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing) | Finds private things in a skill before you publish it. |
-| [imdb-netflix-watch-journal-to-second-brain](https://github.com/jenny-gecglr/imdb-netflix-watch-journal-to-second-brain) | A private journal of what I watched, from my Netflix and IMDb history. |
+| [watch-journal](https://github.com/jenny-gecglr/watch-journal) | A private journal of what I watched, from Netflix, Disney+, HBO Max and IMDb. |
 | [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator) | Hand Claude a prompt file and get numbered images and video from Google Flow, with credit approval, a storyboard and a rough cut. |
 | [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
 | [batch-upscale-to-4k-use-google-colab-gpu](https://github.com/jenny-gecglr/batch-upscale-to-4k-use-google-colab-gpu) | Colab Batch Upscaler: drop a zip of images into Drive and get every one back 4x larger on a Colab GPU. |
@@ -64,7 +64,7 @@ I build and test AI workflows for YouTube production and knowledge management. H
 - [obsidian-second-brain-vault-checker](https://github.com/jenny-gecglr/obsidian-second-brain-vault-checker): find what an agent broke in a vault
 - [session-handoff-notes](https://github.com/jenny-gecglr/session-handoff-notes): end a session with a checked handoff note
 - [youtube-to-second-brain](https://github.com/jenny-gecglr/youtube-to-second-brain): learn from YouTube channels into your own notes
-- [imdb-netflix-watch-journal-to-second-brain](https://github.com/jenny-gecglr/imdb-netflix-watch-journal-to-second-brain): a private journal of what I watched
+- [watch-journal](https://github.com/jenny-gecglr/watch-journal): a private journal of what I watched
 
 **Other**
 - [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit): run AI tools as a team, with starter templates
