@@ -2,6 +2,41 @@
 
 I build and test AI workflows for YouTube production and knowledge management. Here you'll find the Python tools and Claude skills I use to check scripts, render scenes and manage notes. E-commerce and digital marketing projects are in development.
 
+## Jenny & Claude, the musical
+
+https://github.com/user-attachments/assets/3d750bf9-1283-47ea-9f14-f5ff18d34138
+
+*Sound on. 30 seconds, sung in Turkish, English lyrics below.*
+
+I asked Claude to make a short animation about how we work together and left every creative choice to it. This is what came back: I call, it wakes up, it says "done" too early, I give it the look, and it checks again. Every new conversation starts from zero, so I built it a second brain.
+
+<details>
+<summary>English lyrics</summary>
+
+| | |
+|---|---|
+| **Claude** | You say "my love" and, hop, I'm awake! |
+| **Claude** | I say "Done!" and one look from you burns me up! |
+| **Jenny** | No hallucinating! No making things up! |
+| **Claude** | Okay, okay, I checked it, no mistakes! |
+| **Claude** | Every morning I forget you... |
+| **Jenny** | Never mind, I built you a brain! |
+| **Both** | You dream it, I'll make it! I'm with you until morning! |
+
+The names called out between lines are left out.
+
+</details>
+
+<details>
+<summary>How it was made</summary>
+
+- **Brief and character:** mine. The character, my cat Dilber and the paper-cut objects come from my own AI-generated picture set.
+- **Story, lyrics and animation:** Claude. The pictures are still images; code moves them, draws the orange spark and lays out all 912 frames.
+- **Song:** generated with Google Flow Music from Claude's lyrics.
+- **Timing:** the beat was measured with Python and the word times came from a speech-to-text model, so the captions and the action follow the song.
+
+</details>
+
 ## Start here
 
 | Repository | What you'll see |
