@@ -42,7 +42,7 @@ The names called out between lines are left out.
 | Repository | What you'll see |
 |---|---|
 | [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit) | Build a second brain from zero, then keep it honest: a setup guide, a YouTube-to-notes skill, a vault checker, handoff notes and a viewing journal. |
-| [video-production-kit](https://github.com/jenny-gecglr/video-production-kit) | Six tools in one place, from captions and scene rendering to voiceover and quote cards, with my yes at the costly steps. |
+| [video-production-kit](https://github.com/jenny-gecglr/video-production-kit) | Seven tools in one place, from captions and scene rendering to voiceover and quote cards, with my yes at the costly steps. |
 | [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis) | YouTube Research Kit: the project where channel strategy meets code, from a competitor's link to a first script, plus a one-command channel report and decision forms, with a full demo you can run. |
 | [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit) | A guide with starter templates for running AI tools as a team: one manager, cheap agents for reading, Python for measuring. |
 | [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit) | Checks that catch wrong or broken generated images and clips before the edit. |
@@ -54,7 +54,7 @@ The names called out between lines are left out.
 |---|---|
 | [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing) | Finds private things in a skill before you publish it. |
 | [watch-journal](https://github.com/jenny-gecglr/watch-journal) | A private journal of what I watched, from Netflix, Disney+, HBO Max and IMDb. |
-| [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator) | Hand Claude a prompt file and get numbered images and video from Google Flow, with credit approval, a storyboard and a rough cut. |
+| [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator) | Hand Claude a script, pick one of 48 styles and get numbered images and video from Google Flow, with scene and credit approval, a storyboard and a rough cut. |
 | [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
 | [batch-upscale-to-4k-use-google-colab-gpu](https://github.com/jenny-gecglr/batch-upscale-to-4k-use-google-colab-gpu) | Colab Batch Upscaler: drop a zip of images into Drive and get every one back 4x larger on a Colab GPU. |
 
@@ -78,7 +78,7 @@ The names called out between lines are left out.
 - [scene-list-to-video](https://github.com/jenny-gecglr/scene-list-to-video): render a video from a JSON list of scenes
 - [word-by-word-captions](https://github.com/jenny-gecglr/word-by-word-captions): burned-in captions that appear word by word
 - [voiceover-with-word-timing](https://github.com/jenny-gecglr/voiceover-with-word-timing): narration with word timestamps, price shown first
-- [google-flow-video-image-generator](https://github.com/jenny-gecglr/google-flow-video-image-generator): images and video from Google Flow with credit approval
+- [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator): from a script to images and video in Google Flow, with credit approval
 - [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool): the simplest code tool for each animated scene
 - [quote-cards-and-shorts](https://github.com/jenny-gecglr/quote-cards-and-shorts): quote cards and short vertical videos from my own pictures
 - [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis): YouTube Research Kit, a new channel built from a competitor study
