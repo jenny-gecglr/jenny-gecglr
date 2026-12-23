@@ -46,17 +46,46 @@ The names called out between lines are left out.
 | [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis) | YouTube Research Kit: the project where channel strategy meets code, from a competitor's link to a first script, plus a one-command channel report and decision forms, with a full demo you can run. |
 | [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit) | A guide with starter templates for running AI tools as a team: one manager, cheap agents for reading, Python for measuring. |
 | [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit) | Checks that catch wrong or broken generated images and clips before the edit. |
+| [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator) | Hand Claude a script, an idea or your own prompts and get numbered images and videos from Google Flow. Pick one of 48 styles or just continue. Includes scene and credit approval, a storyboard and a rough cut. |
 | [check-ai-writing-kit](https://github.com/jenny-gecglr/check-ai-writing-kit) | Code checks for what a language model wrote: punctuation that changes no word, script rhythm and repeats, prompt rules. |
 
-### Also on their own
+## More projects by topic
+
+### Second brain
 
 | Repository | What it does |
 |---|---|
-| [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing) | Finds private things in a skill before you publish it. |
+| [second-brain-from-scratch](https://github.com/jenny-gecglr/second-brain-from-scratch) | Build an Obsidian vault kept by AI, from zero. |
+| [youtube-to-second-brain](https://github.com/jenny-gecglr/youtube-to-second-brain) | Turn YouTube channels into your own notes. |
+| [obsidian-second-brain-vault-checker](https://github.com/jenny-gecglr/obsidian-second-brain-vault-checker) | Find what an agent broke in a vault. |
+| [session-handoff-notes](https://github.com/jenny-gecglr/session-handoff-notes) | End a session with a checked handoff note. |
 | [watch-journal](https://github.com/jenny-gecglr/watch-journal) | A private journal of what I watched, from Netflix, Disney+, HBO Max and IMDb. |
-| [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator) | Hand Claude a script, an idea or your own prompts and get numbered images and videos from Google Flow. Pick one of 48 styles or just continue. With scene and credit approval, a storyboard and a rough cut. |
-| [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
+
+### Video and images
+
+| Repository | What it does |
+|---|---|
+| [scene-list-to-video](https://github.com/jenny-gecglr/scene-list-to-video) | Render a video from a JSON list of scenes. |
+| [word-by-word-captions](https://github.com/jenny-gecglr/word-by-word-captions) | Burned-in captions that appear word by word. |
+| [voiceover-with-word-timing](https://github.com/jenny-gecglr/voiceover-with-word-timing) | Narration with word timestamps, price shown first. |
+| [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool) | The simplest code tool for each animated scene. |
+| [quote-cards-and-shorts](https://github.com/jenny-gecglr/quote-cards-and-shorts) | Quote cards and short vertical videos from your own pictures. |
 | [batch-upscale-to-4k-use-google-colab-gpu](https://github.com/jenny-gecglr/batch-upscale-to-4k-use-google-colab-gpu) | Colab Batch Upscaler: drop a zip of images into Drive and get every one back 4x larger on a Colab GPU. |
+| [cut-out-figures-no-ai](https://github.com/jenny-gecglr/cut-out-figures-no-ai) | Cut a figure out of a magenta background without an AI model. |
+
+### Writing checks
+
+| Repository | What it does |
+|---|---|
+| [video-script-checker](https://github.com/jenny-gecglr/video-script-checker) | Find rhythm, repeat and copy problems in a script. |
+| [safe-ai-punctuation](https://github.com/jenny-gecglr/safe-ai-punctuation) | Prove a model punctuated a transcript without changing words. |
+
+### AI orchestration
+
+| Repository | What it does |
+|---|---|
+| [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code mod that shows your context and usage limits in one band above the prompt. |
+| [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing) | Find private things in a skill before you publish it. |
 
 ## How I work
 
@@ -67,46 +96,6 @@ The names called out between lines are left out.
 - Personalize your AIs and create your own AI agents.
 - Never sign off on anything without human approval.
 - Small test first, then scale.
-
-## All projects
-
-<details>
-<summary>Show all 23 projects by topic</summary>
-
-**Video production**
-- [video-production-kit](https://github.com/jenny-gecglr/video-production-kit): from script to finished video, with my yes at the costly steps
-- [scene-list-to-video](https://github.com/jenny-gecglr/scene-list-to-video): render a video from a JSON list of scenes
-- [word-by-word-captions](https://github.com/jenny-gecglr/word-by-word-captions): burned-in captions that appear word by word
-- [voiceover-with-word-timing](https://github.com/jenny-gecglr/voiceover-with-word-timing): narration with word timestamps, price shown first
-- [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator): from a script or an idea to images and videos in Google Flow, with credit approval
-- [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool): the simplest code tool for each animated scene
-- [quote-cards-and-shorts](https://github.com/jenny-gecglr/quote-cards-and-shorts): quote cards and short vertical videos from my own pictures
-- [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis): YouTube Research Kit, a new channel built from a competitor study
-
-**Image and video tools**
-- [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit): catch wrong or broken generated images and clips before the edit
-- [batch-upscale-to-4k-use-google-colab-gpu](https://github.com/jenny-gecglr/batch-upscale-to-4k-use-google-colab-gpu): upscale a zip of images on a Colab GPU
-- [cut-out-figures-no-ai](https://github.com/jenny-gecglr/cut-out-figures-no-ai): cut a figure out of a magenta background without an AI model
-
-**Writing checks**
-- [check-ai-writing-kit](https://github.com/jenny-gecglr/check-ai-writing-kit): check what a language model wrote with code
-- [video-script-checker](https://github.com/jenny-gecglr/video-script-checker): find rhythm, repeat and copy problems in a script
-- [safe-ai-punctuation](https://github.com/jenny-gecglr/safe-ai-punctuation): prove a model punctuated a transcript without changing words
-
-**Second brain**
-- [second-brain-from-scratch](https://github.com/jenny-gecglr/second-brain-from-scratch): build an Obsidian vault kept by AI, from zero
-- [second-brain-kit](https://github.com/jenny-gecglr/second-brain-kit): build a second brain from zero, then keep it honest
-- [obsidian-second-brain-vault-checker](https://github.com/jenny-gecglr/obsidian-second-brain-vault-checker): find what an agent broke in a vault
-- [session-handoff-notes](https://github.com/jenny-gecglr/session-handoff-notes): end a session with a checked handoff note
-- [youtube-to-second-brain](https://github.com/jenny-gecglr/youtube-to-second-brain): learn from YouTube channels into your own notes
-- [watch-journal](https://github.com/jenny-gecglr/watch-journal): a private journal of what I watched
-
-**Other**
-- [ai-orchestration-kit](https://github.com/jenny-gecglr/ai-orchestration-kit): run AI tools as a team, with starter templates
-- [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band): context and usage limits in one band in Claude Code
-- [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing): find private things in a skill before publishing it
-
-</details>
 
 ## Tools
 
