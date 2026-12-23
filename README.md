@@ -54,7 +54,7 @@ The names called out between lines are left out.
 |---|---|
 | [find-private-info-before-publishing](https://github.com/jenny-gecglr/find-private-info-before-publishing) | Finds private things in a skill before you publish it. |
 | [watch-journal](https://github.com/jenny-gecglr/watch-journal) | A private journal of what I watched, from Netflix, Disney+, HBO Max and IMDb. |
-| [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator) | Hand Claude a script, pick one of 48 styles and get numbered images and video from Google Flow, with scene and credit approval, a storyboard and a rough cut. |
+| [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator) | Hand Claude a script, an idea or your own prompts and get numbered images and videos from Google Flow. Pick one of 48 styles or just continue. With scene and credit approval, a storyboard and a rough cut. |
 | [usage-limit-band](https://github.com/jenny-gecglr/usage-limit-band) | A Claude Code tool explained with a screenshot, showing your context and usage limits above the prompt. |
 | [batch-upscale-to-4k-use-google-colab-gpu](https://github.com/jenny-gecglr/batch-upscale-to-4k-use-google-colab-gpu) | Colab Batch Upscaler: drop a zip of images into Drive and get every one back 4x larger on a Colab GPU. |
 
@@ -78,7 +78,7 @@ The names called out between lines are left out.
 - [scene-list-to-video](https://github.com/jenny-gecglr/scene-list-to-video): render a video from a JSON list of scenes
 - [word-by-word-captions](https://github.com/jenny-gecglr/word-by-word-captions): burned-in captions that appear word by word
 - [voiceover-with-word-timing](https://github.com/jenny-gecglr/voiceover-with-word-timing): narration with word timestamps, price shown first
-- [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator): from a script to images and video in Google Flow, with credit approval
+- [script-to-google-flow-image-video-generator](https://github.com/jenny-gecglr/script-to-google-flow-image-video-generator): from a script or an idea to images and videos in Google Flow, with credit approval
 - [pick-the-right-animation-tool](https://github.com/jenny-gecglr/pick-the-right-animation-tool): the simplest code tool for each animated scene
 - [quote-cards-and-shorts](https://github.com/jenny-gecglr/quote-cards-and-shorts): quote cards and short vertical videos from my own pictures
 - [youtube-automation-competitor-analysis](https://github.com/jenny-gecglr/youtube-automation-competitor-analysis): YouTube Research Kit, a new channel built from a competitor study
